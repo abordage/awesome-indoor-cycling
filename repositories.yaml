@@ -4,11 +4,101 @@ $schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome
 categories:
   - name: Virtual Cycling
     description: "Online and offline virtual cycling apps and platforms"
+    repos:
+      - url: https://github.com/zoffline/zwift-offline
+      - url: https://github.com/SauceLLC/sauce4zwift
+      - url: https://github.com/netbrain/zwift
+      - url: https://github.com/sandermvanvliet/RoadCaptain
+      - url: https://github.com/andipaetzold/zwiftmap
+      - url: https://github.com/chadj/gpedal
+      - url: https://github.com/OpenBikeControl/bikecontrol
+      - url: https://github.com/pepperstm/velopopuli
+      - url: https://github.com/Lethonium/OpenRadlr
+      - url: https://github.com/AyushPandey218/Wanderlap
+      - url: https://github.com/Dj0ulo/mywhoosh-linux
+      - url: https://github.com/thpg/rezvivo
+      - url: https://github.com/ORQWA/ORQWA
+      - url: https://github.com/TheElysium/opencycling
+      - url: https://github.com/Arthurpfz/croissant-ride
+      - url: https://github.com/chrisperkles/serpentine
+      - url: https://github.com/michidk/VoxVelo
+      - url: https://github.com/evanjt/rouvy-linux
+      - url: https://github.com/bpauli/zwift-bootstrap
+      - url: https://github.com/natrontech/wattroom
+
   - name: Structured Training
     description: "ERG workouts, plans, and structured indoor sessions"
+    repos:
+      - url: https://github.com/dvmarinoff/Auuki
+      - url: https://github.com/dundring/trainer
+      - url: https://github.com/Feeflak/4Form
+      - url: https://github.com/bfree-trainer/bfree
+      - url: https://github.com/MaximumTrainer/MaximumTrainer_Redux
+      - url: https://github.com/platypus45/domestique
+      - url: https://github.com/breiko83/zwo-editor
+      - url: https://github.com/h4l/zwift-workout-file-reference
+      - url: https://github.com/jsmolka/workin
+      - url: https://github.com/dacronje-quant/Apex-Velo-Lab
+      - url: https://github.com/helderlopes/MRC_creator
+      - url: https://github.com/canssens/bullwatt
+      - url: https://github.com/jetoneza/cycling_trainer
+
   - name: Trainer Protocols
     description: "FTMS, FitShow, and related Bluetooth trainer stacks"
+    repos:
+      - url: https://github.com/dudanov/python-pyftms
+      - url: https://github.com/dudanov/hassio-ftms
+      - url: https://github.com/Malte2036/flutter_ftms
+      - url: https://github.com/gamma/FTMS-Bluetooth
+      - url: https://github.com/michallaskowski/FTMSTrainer
+      - url: https://github.com/zacharyedwardbull/pycycling
+      - url: https://github.com/wklenk/web-bluetooth-bike-trainer
+      - url: https://github.com/Decathlon/domyos-developers
+      - url: https://github.com/OpenBikeControl/openbikecontrol-protocol
+      - url: https://github.com/nilsauf/FTMS.NET
+      - url: https://github.com/frakw/BLE_FTMS_IndoorBike
+      - url: https://github.com/mywhoosh-community/mywhoosh-api
+
   - name: Hardware & Firmware
     description: "Smart trainers, sensors, and device firmware"
+    repos:
+      - url: https://github.com/doudar/SmartSpin2k
+      - url: https://github.com/WouterJD/FortiusANT
+      - url: https://github.com/ptx2/gymnasticon
+      - url: https://github.com/Berg0162/simcline
+      - url: https://github.com/Berg0162/Simcline-V2
+      - url: https://github.com/kswiorek/ble-ftms
+      - url: https://github.com/ajs123/KBikeBLE
+      - url: https://github.com/vincent290587/Climber
+      - url: https://github.com/jvivenot/KickrShiftr
+      - url: https://github.com/JuergenLeber/SHIFTR
+      - url: https://github.com/totalreverse/ttyT1941
+      - url: https://github.com/stareat/wahoo-kickr-bike-shift-display
+      - url: https://github.com/jurzz/kickrbike_display
+      - url: https://github.com/matandoocorpo/Zwift-Steer
+      - url: https://github.com/john-38787364/antifier
+      - url: https://github.com/bestie-org/BEStie
+      - url: https://github.com/jamesmontemagno/mycadence-arduino
+      - url: https://github.com/aothmane-control/OpenTrainer
+
   - name: Tools & Integrations
     description: "Bridges, analytics, and companion utilities"
+    repos:
+      - url: https://github.com/cagnulein/qdomyos-zwift
+      - url: https://github.com/cagnulein/QZCompanionNordictrackTreadmill
+      - url: https://github.com/paixaop/zwack
+      - url: https://github.com/GoldenCheetah/GoldenCheetah
+      - url: https://github.com/snicker/zwift_hass
+      - url: https://github.com/freekode/tp2intervals
+      - url: https://github.com/ajchellew/zwiftplay
+      - url: https://github.com/thomaschampagne/zwiftboard
+      - url: https://github.com/Ogadai/zwift-mobile-api
+      - url: https://github.com/jsmits/zwift-client
+      - url: https://github.com/ruffk/ZwiftActivityMonitor
+      - url: https://github.com/kloppen/trainerpi
+      - url: https://github.com/starryalley/CSC_BLE_Bridge
+      - url: https://github.com/richbl/go-ble-sync-cycle
+      - url: https://github.com/benoitzelsmann/swift-click
+      - url: https://github.com/hugoBourretDesmarais/TrainerHUD
+      - url: https://github.com/jasasonc/clickbridge
+      - url: https://github.com/mywhoosh-community/mywhoosh-mcp-server
