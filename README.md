@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-indoor-cycling?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-45-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-46-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-indoor-cycling?color=blue)](https://github.com/abordage/awesome-indoor-cycling/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-9,701-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-9,718-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-indoor-cycling)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -80,6 +80,7 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 - Python client for the Zwift Mobile API [jsmits/zwift-client](https://github.com/jsmits/zwift-client) ☆`62`
 - Syncs video playback to BLE cycling speed and cadence [richbl/go-ble-sync-cycle](https://github.com/richbl/go-ble-sync-cycle) ☆`30`
 - Uses Zwift Click with MyWhoosh for shifting and ERG [benoitzelsmann/swift-click](https://github.com/benoitzelsmann/swift-click) ☆`23`
+- Uses a gamepad to shift and steer in Zwift [VoltageSolutions/GameControllerForZwift](https://github.com/VoltageSolutions/GameControllerForZwift) ☆`17`
 
 
 ---
@@ -117,24 +118,33 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 
 ---
 
-## 🌱 14 rising
+## 🌱 23 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Indoor cycling studio with smart trainer control and analytics [frr0/Veloberg](https://github.com/frr0/Veloberg) ☆`3`
 1. Turns Minecraft into an indoor cycling workout on a smart trainer [michidk/VoxVelo](https://github.com/michidk/VoxVelo) ☆`8`
 1. Indoor cycling on a smart trainer or OpenStreetMap in 3D [thpg/rezvivo](https://github.com/thpg/rezvivo) ☆`13`
 1. Creates and runs smart trainer workouts in the browser [jsmolka/workin](https://github.com/jsmolka/workin) ☆`12`
+1. Phone bridge from shifters and remotes to indoor apps [alixdevapp/Shiftlink](https://github.com/alixdevapp/Shiftlink) ☆`4`
 1. Desktop ERG workouts on a smart trainer over Bluetooth [TheElysium/opencycling](https://github.com/TheElysium/opencycling) ☆`10`
+1. Adds Zwift virtual shifting to Wahoo KICKR V5 [f0ns/VirtuShift](https://github.com/f0ns/VirtuShift) ☆`3`
+1. Browser 3D indoor cycling game over Web Bluetooth FTMS [henrysachs/voltonaut](https://github.com/henrysachs/voltonaut) ☆`2`
+1. Adds BlueZ BLE to netbrain/zwift without a phone bridge [JorgeMaTeixeira/zwift-docker-ble](https://github.com/JorgeMaTeixeira/zwift-docker-ble) ☆`2`
 1. Installs and runs Zwift on Linux with Wine and BLE sensors [bpauli/zwift-bootstrap](https://github.com/bpauli/zwift-bootstrap) ☆`8`
+1. Browser indoor cycling over ANT+ USB or Bluetooth LE [baktakt/open-ride-app](https://github.com/baktakt/open-ride-app) ☆`6`
 1. Maps Zwift Click v2 buttons to keyboard keys on Linux [jasasonc/clickbridge](https://github.com/jasasonc/clickbridge) ☆`7`
 1. Launches a watt-controlled session on an indoor trainer [canssens/bullwatt](https://github.com/canssens/bullwatt) ☆`10`
+1. Maps CYCPLUS BC2 buttons to MyWhoosh virtual shifting [dxD7/CYCPLUS-BC2-Virtual-Shifter](https://github.com/dxD7/CYCPLUS-BC2-Virtual-Shifter) ☆`6`
 1. Simulates road incline by lifting the front of the bike [Berg0162/Simcline-V3](https://github.com/Berg0162/Simcline-V3) ☆`3`
 1. Browser ERG workouts over Web Bluetooth with 3D worlds [Arthurpfz/croissant-ride](https://github.com/Arthurpfz/croissant-ride) ☆`12`
 1. Build guide for running Rouvy on Linux with patched Wine [evanjt/rouvy-linux](https://github.com/evanjt/rouvy-linux) ☆`14`
 1. Shows Wahoo Kickr workouts and GPX climbs on Android [aothmane-control/OpenTrainer](https://github.com/aothmane-control/OpenTrainer) ☆`10`
 1. Rides real OSM roads in 3D on a smart trainer from Chrome [chrisperkles/serpentine](https://github.com/chrisperkles/serpentine) ☆`7`
+1. Rides Cyberpunk 2077 Night City on a smart trainer [Designgraphik/tour-de-night-city](https://github.com/Designgraphik/tour-de-night-city) ☆`5`
 1. Virtual shifting overlay for trainers and Zwift Click [hugoBourretDesmarais/TrainerHUD](https://github.com/hugoBourretDesmarais/TrainerHUD) ☆`11`
 1. BLE client for the Fitness Machine Service [nilsauf/FTMS.NET](https://github.com/nilsauf/FTMS.NET) ☆`11`
+1. Browser FTMS dashboard for workouts and free rides [wolfv/cycling-workout](https://github.com/wolfv/cycling-workout) ☆`10`
 
 
 
