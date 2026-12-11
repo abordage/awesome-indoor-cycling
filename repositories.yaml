@@ -6,98 +6,157 @@ categories:
     description: "Online and offline virtual cycling apps and platforms"
     repos:
       - url: https://github.com/zoffline/zwift-offline
+        description: "Runs Zwift offline through a local game server"
       - url: https://github.com/SauceLLC/sauce4zwift
+        description: "Adds stats and widgets to the Zwift cycling client"
       - url: https://github.com/netbrain/zwift
+        description: "Runs Zwift on Linux in Docker with the companion app"
       - url: https://github.com/sandermvanvliet/RoadCaptain
       - url: https://github.com/andipaetzold/zwiftmap
+        description: "Interactive map of Zwift worlds, routes, and segments"
       - url: https://github.com/chadj/gpedal
+        description: "Rides Google Street View with a Bluetooth bike power meter"
       - url: https://github.com/OpenBikeControl/bikecontrol
+        description: "Virtual gear shifting for rider apps via Zwift controllers"
       - url: https://github.com/pepperstm/velopopuli
+        description: "Indoor cycling over GPX and OSM routes with smart trainer control"
       - url: https://github.com/Lethonium/OpenRadlr
+        description: "Indoor cycling with friends and bots on a smart trainer"
       - url: https://github.com/AyushPandey218/Wanderlap
+        description: "Rides a new real-world road each day on an FTMS bike"
       - url: https://github.com/Dj0ulo/mywhoosh-linux
+        description: "Runs MyWhoosh on Linux with Bluetooth trainers"
       - url: https://github.com/thpg/rezvivo
+        description: "Indoor cycling on a smart trainer or OpenStreetMap in 3D"
       - url: https://github.com/ORQWA/ORQWA
+        description: "Local-first indoor cycling over GPX routes and ride video"
       - url: https://github.com/TheElysium/opencycling
+        description: "Desktop ERG workouts on a smart trainer over Bluetooth"
       - url: https://github.com/Arthurpfz/croissant-ride
+        description: "Browser ERG workouts over Web Bluetooth with 3D worlds"
       - url: https://github.com/chrisperkles/serpentine
+        description: "Rides real OSM roads in 3D on a smart trainer from Chrome"
       - url: https://github.com/michidk/VoxVelo
+        description: "Turns Minecraft into an indoor cycling workout on a smart trainer"
       - url: https://github.com/evanjt/rouvy-linux
+        description: "Build guide for running Rouvy on Linux with patched Wine"
       - url: https://github.com/bpauli/zwift-bootstrap
+        description: "Installs and runs Zwift on Linux with Wine and BLE sensors"
       - url: https://github.com/natrontech/wattroom
+        description: "Collaborative indoor cycling with workouts and FTMS control"
 
   - name: Structured Training
     description: "ERG workouts, plans, and structured indoor sessions"
     repos:
       - url: https://github.com/dvmarinoff/Auuki
+        description: "Runs structured smart trainer workouts in the browser"
       - url: https://github.com/dundring/trainer
+        description: "Controls and tracks smart trainer workouts in the browser"
       - url: https://github.com/Feeflak/4Form
+        description: "Community bike trainer app for custom workouts"
       - url: https://github.com/bfree-trainer/bfree
+        description: "Browser smart trainer app over Web Bluetooth"
       - url: https://github.com/MaximumTrainer/MaximumTrainer_Redux
+        description: "Cross-platform indoor cycling with FTMS ERG workouts"
       - url: https://github.com/platypus45/domestique
+        description: "Adaptive cycling planner with injury-prevention guardrails"
       - url: https://github.com/breiko83/zwo-editor
+        description: "Creates and edits Zwift .zwo workout files in the browser"
       - url: https://github.com/h4l/zwift-workout-file-reference
       - url: https://github.com/jsmolka/workin
+        description: "Creates and runs smart trainer workouts in the browser"
       - url: https://github.com/dacronje-quant/Apex-Velo-Lab
+        description: "Local ERG rides, training analytics, plans, and AI coaching"
       - url: https://github.com/helderlopes/MRC_creator
+        description: "Creates .mrc, .erg, .zwo and .fit workouts from a text file"
       - url: https://github.com/canssens/bullwatt
+        description: "Launches a watt-controlled session on an indoor trainer"
       - url: https://github.com/jetoneza/cycling_trainer
 
   - name: Trainer Protocols
     description: "FTMS, FitShow, and related Bluetooth trainer stacks"
     repos:
       - url: https://github.com/dudanov/python-pyftms
+        description: "Async Python client for Bluetooth FTMS fitness machines"
       - url: https://github.com/dudanov/hassio-ftms
+        description: "Home Assistant component for Bluetooth FTMS fitness equipment"
       - url: https://github.com/Malte2036/flutter_ftms
+        description: "Connects Flutter apps to FTMS devices over BLE"
       - url: https://github.com/gamma/FTMS-Bluetooth
       - url: https://github.com/michallaskowski/FTMSTrainer
       - url: https://github.com/zacharyedwardbull/pycycling
+        description: "Controls BLE bike trainers, power meters, and HR monitors"
       - url: https://github.com/wklenk/web-bluetooth-bike-trainer
+        description: "Controls a bike trainer via Web Bluetooth on GPX tracks"
       - url: https://github.com/Decathlon/domyos-developers
+        description: "Resources for building apps for Domyos fitness machines"
       - url: https://github.com/OpenBikeControl/openbikecontrol-protocol
+        description: "Bike controllable protocol via mDNS or Bluetooth"
       - url: https://github.com/nilsauf/FTMS.NET
+        description: "BLE client for the Fitness Machine Service"
       - url: https://github.com/frakw/BLE_FTMS_IndoorBike
       - url: https://github.com/mywhoosh-community/mywhoosh-api
+        description: "Unofficial API documentation for MyWhoosh"
 
   - name: Hardware & Firmware
     description: "Smart trainers, sensors, and device firmware"
     repos:
       - url: https://github.com/doudar/SmartSpin2k
+        description: "Transforms a spin bike into a smart trainer"
       - url: https://github.com/WouterJD/FortiusANT
+        description: "Bridges pre-smart Tacx trainers to apps over ANT or BLE"
       - url: https://github.com/ptx2/gymnasticon
       - url: https://github.com/Berg0162/Simcline-V3
+        description: "Simulates road incline by lifting the front of the bike"
       - url: https://github.com/kswiorek/ble-ftms
       - url: https://github.com/ajs123/KBikeBLE
       - url: https://github.com/vincent290587/Climber
       - url: https://github.com/jvivenot/KickrShiftr
       - url: https://github.com/JuergenLeber/SHIFTR
+        description: "BLE to Direct Connect bridge that adds virtual shifting for Zwift"
       - url: https://github.com/totalreverse/ttyT1941
       - url: https://github.com/stareat/wahoo-kickr-bike-shift-display
+        description: "Shows Wahoo KICKR BIKE SHIFT on a LilyGO T-Display"
       - url: https://github.com/jurzz/kickrbike_display
       - url: https://github.com/matandoocorpo/Zwift-Steer
       - url: https://github.com/john-38787364/antifier
       - url: https://github.com/bestie-org/BEStie
+        description: "Bridges Bosch eBike Live Data to FTMS over nRF5"
       - url: https://github.com/jamesmontemagno/mycadence-arduino
       - url: https://github.com/aothmane-control/OpenTrainer
+        description: "Shows Wahoo Kickr workouts and GPX climbs on Android"
 
   - name: Tools & Integrations
     description: "Bridges, analytics, and companion utilities"
     repos:
       - url: https://github.com/cagnulein/qdomyos-zwift
+        description: "Zwift bridge for smart treadmills and bikes"
       - url: https://github.com/cagnulein/QZCompanionNordictrackTreadmill
+        description: "NordicTrack treadmill and bike companion for QZ"
       - url: https://github.com/paixaop/zwack
+        description: "Simulates an indoor bike trainer or runner over BLE"
       - url: https://github.com/GoldenCheetah/GoldenCheetah
+        description: "Performance software for cyclists, runners, and coaches"
       - url: https://github.com/snicker/zwift_hass
+        description: "Zwift sensor integration for Home Assistant"
       - url: https://github.com/freekode/tp2intervals
+        description: "Syncs TrainingPeaks, TrainerRoad, and Intervals.icu"
       - url: https://github.com/ajchellew/zwiftplay
       - url: https://github.com/thomaschampagne/zwiftboard
+        description: "Maps a Zwift Click V2 to a Bluetooth keyboard in any app"
       - url: https://github.com/Ogadai/zwift-mobile-api
       - url: https://github.com/jsmits/zwift-client
+        description: "Python client for the Zwift Mobile API"
       - url: https://github.com/ruffk/ZwiftActivityMonitor
       - url: https://github.com/kloppen/trainerpi
       - url: https://github.com/starryalley/CSC_BLE_Bridge
+        description: "Bridges ANT+ CSC and HR sensors to Bluetooth LE"
       - url: https://github.com/richbl/go-ble-sync-cycle
+        description: "Syncs video playback to BLE cycling speed and cadence"
       - url: https://github.com/benoitzelsmann/swift-click
+        description: "Uses Zwift Click with MyWhoosh for shifting and ERG"
       - url: https://github.com/hugoBourretDesmarais/TrainerHUD
+        description: "Virtual shifting overlay for trainers and Zwift Click"
       - url: https://github.com/jasasonc/clickbridge
+        description: "Maps Zwift Click v2 buttons to keyboard keys on Linux"
       - url: https://github.com/mywhoosh-community/mywhoosh-mcp-server
