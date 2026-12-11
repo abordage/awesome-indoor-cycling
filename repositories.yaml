@@ -44,6 +44,12 @@ categories:
         description: "Installs and runs Zwift on Linux with Wine and BLE sensors"
       - url: https://github.com/natrontech/wattroom
         description: "Collaborative indoor cycling with workouts and FTMS control"
+      - url: https://github.com/Designgraphik/tour-de-night-city
+        description: "Rides Cyberpunk 2077 Night City on a smart trainer"
+      - url: https://github.com/henrysachs/voltonaut
+        description: "Browser 3D indoor cycling game over Web Bluetooth FTMS"
+      - url: https://github.com/JorgeMaTeixeira/zwift-docker-ble
+        description: "Adds BlueZ BLE to netbrain/zwift without a phone bridge"
 
   - name: Structured Training
     description: "ERG workouts, plans, and structured indoor sessions"
@@ -72,6 +78,12 @@ categories:
       - url: https://github.com/canssens/bullwatt
         description: "Launches a watt-controlled session on an indoor trainer"
       - url: https://github.com/jetoneza/cycling_trainer
+      - url: https://github.com/wolfv/cycling-workout
+        description: "Browser FTMS dashboard for workouts and free rides"
+      - url: https://github.com/baktakt/open-ride-app
+        description: "Browser indoor cycling over ANT+ USB or Bluetooth LE"
+      - url: https://github.com/frr0/Veloberg
+        description: "Indoor cycling studio with smart trainer control and analytics"
 
   - name: Trainer Protocols
     description: "FTMS, FitShow, and related Bluetooth trainer stacks"
@@ -97,6 +109,8 @@ categories:
       - url: https://github.com/frakw/BLE_FTMS_IndoorBike
       - url: https://github.com/mywhoosh-community/mywhoosh-api
         description: "Unofficial API documentation for MyWhoosh"
+      - url: https://github.com/dvmarinoff/WebANT
+        description: "Brings ANT+ sensor connectivity into the browser"
 
   - name: Hardware & Firmware
     description: "Smart trainers, sensors, and device firmware"
@@ -125,6 +139,14 @@ categories:
       - url: https://github.com/jamesmontemagno/mycadence-arduino
       - url: https://github.com/aothmane-control/OpenTrainer
         description: "Shows Wahoo Kickr workouts and GPX climbs on Android"
+      - url: https://github.com/360manu/kettlerUSB2BLE
+        description: "Bridges USB Kettler bikes to BLE FTMS for Zwift"
+      - url: https://github.com/tao-j/FreeFitness
+        description: "Bridges Keiser M-series bike BLE data to ANT+ profiles"
+      - url: https://github.com/Berg0162/Tacx-Virtual-Shifting
+        description: "Adds virtual shifting to legacy Tacx smart trainers"
+      - url: https://github.com/Berg0162/Tacx-Dongle-VS
+        description: "LilyGO dongle that adds virtual shifting to older Tacx"
 
   - name: Tools & Integrations
     description: "Bridges, analytics, and companion utilities"
@@ -160,3 +182,15 @@ categories:
       - url: https://github.com/jasasonc/clickbridge
         description: "Maps Zwift Click v2 buttons to keyboard keys on Linux"
       - url: https://github.com/mywhoosh-community/mywhoosh-mcp-server
+      - url: https://github.com/VoltageSolutions/GameControllerForZwift
+        description: "Uses a gamepad to shift and steer in Zwift"
+      - url: https://github.com/nathanbrittin/BikeStation
+        description: "Local Windows dashboard for Echelon Connect bikes"
+      - url: https://github.com/dxD7/CYCPLUS-BC2-Virtual-Shifter
+        description: "Maps CYCPLUS BC2 buttons to MyWhoosh virtual shifting"
+      - url: https://github.com/dadepro/zwift-virtual-shifting
+        description: "Virtual shifting on Kickr V5 with Zwift Click controllers"
+      - url: https://github.com/alixdevapp/Shiftlink
+        description: "Phone bridge from shifters and remotes to indoor apps"
+      - url: https://github.com/f0ns/VirtuShift
+        description: "Adds Zwift virtual shifting to Wahoo KICKR V5"
