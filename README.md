@@ -148,6 +148,11 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 
 
 
+## Related
+
+- [awesome-garmin](https://github.com/abordage/awesome-garmin) - Connect IQ watch faces, data fields, and gadgets
+- [awesome-home-assistant](https://github.com/abordage/awesome-home-assistant) - Integrations, dashboards, and add-ons for Home Assistant
+
 ## Contributing
 
 Please see [CONTRIBUTING](.github/CONTRIBUTING.md) for details.
