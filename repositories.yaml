@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+$schema: https://raw.githubusercontent.com/abordage/schemas/main/schemas/awesome-repositories/awesome-repositories.schema.json
+
+categories:
+  - name: Virtual Cycling
+    description: "Online and offline virtual cycling apps and platforms"
+  - name: Structured Training
+    description: "ERG workouts, plans, and structured indoor sessions"
+  - name: Trainer Protocols
+    description: "FTMS, FitShow, and related Bluetooth trainer stacks"
+  - name: Hardware & Firmware
+    description: "Smart trainers, sensors, and device firmware"
+  - name: Tools & Integrations
+    description: "Bridges, analytics, and companion utilities"
