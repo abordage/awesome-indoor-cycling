@@ -109,6 +109,8 @@ categories:
       - url: https://github.com/frakw/BLE_FTMS_IndoorBike
       - url: https://github.com/mywhoosh-community/mywhoosh-api
         description: "Unofficial API documentation for MyWhoosh"
+      - url: https://github.com/abordage/unixfit-sb990-ble
+        description: "FitShow and FTMS protocol notes for a UNIX Fit bike"
       - url: https://github.com/dvmarinoff/WebANT
         description: "Brings ANT+ sensor connectivity into the browser"
 
