@@ -192,7 +192,5 @@ categories:
         description: "Maps CYCPLUS BC2 buttons to MyWhoosh virtual shifting"
       - url: https://github.com/dadepro/zwift-virtual-shifting
         description: "Virtual shifting on Kickr V5 with Zwift Click controllers"
-      - url: https://github.com/alixdevapp/Shiftlink
-        description: "Phone bridge from shifters and remotes to indoor apps"
       - url: https://github.com/f0ns/VirtuShift
         description: "Adds Zwift virtual shifting to Wahoo KICKR V5"
