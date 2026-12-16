@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-indoor-cycling?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-45-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-44-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-indoor-cycling?color=blue)](https://github.com/abordage/awesome-indoor-cycling/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-9,713-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-9,709-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-indoor-cycling)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -27,18 +27,17 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 
 ## Virtual Cycling
 
-- Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,466`
-- Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`727`
-- Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`681`
+- Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,467`
+- Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`728`
+- Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`682`
 - Adds stats and widgets to the Zwift cycling client [SauceLLC/sauce4zwift](https://github.com/SauceLLC/sauce4zwift) ☆`179`
 - Rides Google Street View with a Bluetooth bike power meter [chadj/gpedal](https://github.com/chadj/gpedal) ☆`149`
-- Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`85`
-- Rides a new real-world road each day on an FTMS bike [AyushPandey218/Wanderlap](https://github.com/AyushPandey218/Wanderlap) ☆`68`
+- Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`86`
+- Rides a new real-world road each day on an FTMS bike [AyushPandey218/Wanderlap](https://github.com/AyushPandey218/Wanderlap) ☆`70`
 - Interactive map of Zwift worlds, routes, and segments [andipaetzold/zwiftmap](https://github.com/andipaetzold/zwiftmap) ☆`58`
-- Indoor cycling with friends and bots on a smart trainer [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) ☆`33`
-- Indoor cycling over GPX and OSM routes with smart trainer control [pepperstm/velopopuli](https://github.com/pepperstm/velopopuli) ☆`23`
-- Local-first indoor cycling over GPX routes and ride video [ORQWA/ORQWA](https://github.com/ORQWA/ORQWA) ☆`21`
-- Collaborative indoor cycling with workouts and FTMS control [natrontech/wattroom](https://github.com/natrontech/wattroom) ☆`16`
+- Indoor cycling with friends and bots on a smart trainer [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) ☆`34`
+- Indoor cycling over GPX and OSM routes with smart trainer control [pepperstm/velopopuli](https://github.com/pepperstm/velopopuli) ☆`24`
+- Local-first indoor cycling over GPX routes and ride video [ORQWA/ORQWA](https://github.com/ORQWA/ORQWA) ☆`22`
 ## Structured Training
 
 - Runs structured smart trainer workouts in the browser [dvmarinoff/Auuki](https://github.com/dvmarinoff/Auuki) ☆`938`
@@ -53,7 +52,7 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 ## Trainer Protocols
 
 - Controls BLE bike trainers, power meters, and HR monitors [zacharyedwardbull/pycycling](https://github.com/zacharyedwardbull/pycycling) ☆`176`
-- Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`78`
+- Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`79`
 - Bike controllable protocol via mDNS or Bluetooth [OpenBikeControl/openbikecontrol-protocol](https://github.com/OpenBikeControl/openbikecontrol-protocol) ☆`34`
 - Async Python client for Bluetooth FTMS fitness machines [dudanov/python-pyftms](https://github.com/dudanov/python-pyftms) ☆`39`
 - Controls a bike trainer via Web Bluetooth on GPX tracks [wklenk/web-bluetooth-bike-trainer](https://github.com/wklenk/web-bluetooth-bike-trainer) ☆`16`
@@ -69,7 +68,7 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 ## Tools & Integrations
 
 - Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,278`
-- Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`942`
+- Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`943`
 - Simulates an indoor bike trainer or runner over BLE [paixaop/zwack](https://github.com/paixaop/zwack) ☆`129`
 - Syncs TrainingPeaks, TrainerRoad, and Intervals.icu [freekode/tp2intervals](https://github.com/freekode/tp2intervals) ☆`101`
 - NordicTrack treadmill and bike companion for QZ [cagnulein/QZCompanionNordictrackTreadmill](https://github.com/cagnulein/QZCompanionNordictrackTreadmill) ☆`85`
@@ -77,7 +76,7 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 - Bridges ANT+ CSC and HR sensors to Bluetooth LE [starryalley/CSC_BLE_Bridge](https://github.com/starryalley/CSC_BLE_Bridge) ☆`78`
 - Maps a Zwift Click V2 to a Bluetooth keyboard in any app [thomaschampagne/zwiftboard](https://github.com/thomaschampagne/zwiftboard) ☆`64`
 - Python client for the Zwift Mobile API [jsmits/zwift-client](https://github.com/jsmits/zwift-client) ☆`62`
-- Syncs video playback to BLE cycling speed and cadence [richbl/go-ble-sync-cycle](https://github.com/richbl/go-ble-sync-cycle) ☆`31`
+- Syncs video playback to BLE cycling speed and cadence [richbl/go-ble-sync-cycle](https://github.com/richbl/go-ble-sync-cycle) ☆`32`
 - Uses Zwift Click with MyWhoosh for shifting and ERG [benoitzelsmann/swift-click](https://github.com/benoitzelsmann/swift-click) ☆`25`
 - Uses a gamepad to shift and steer in Zwift [VoltageSolutions/GameControllerForZwift](https://github.com/VoltageSolutions/GameControllerForZwift) ☆`17`
 
@@ -89,11 +88,11 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 > The most starred projects in this list, sorted by GitHub stars.
 
 1. Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,278`
-1. Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,466`
-1. Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`942`
+1. Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,467`
+1. Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`943`
 1. Runs structured smart trainer workouts in the browser [dvmarinoff/Auuki](https://github.com/dvmarinoff/Auuki) ☆`938`
-1. Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`727`
-1. Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`681`
+1. Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`728`
+1. Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`682`
 1. Transforms a spin bike into a smart trainer [doudar/SmartSpin2k](https://github.com/doudar/SmartSpin2k) ☆`293`
 1. Adds stats and widgets to the Zwift cycling client [SauceLLC/sauce4zwift](https://github.com/SauceLLC/sauce4zwift) ☆`179`
 1. Controls BLE bike trainers, power meters, and HR monitors [zacharyedwardbull/pycycling](https://github.com/zacharyedwardbull/pycycling) ☆`176`
@@ -103,30 +102,31 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 1. Syncs TrainingPeaks, TrainerRoad, and Intervals.icu [freekode/tp2intervals](https://github.com/freekode/tp2intervals) ☆`101`
 1. Creates and edits Zwift .zwo workout files in the browser [breiko83/zwo-editor](https://github.com/breiko83/zwo-editor) ☆`97`
 1. Controls and tracks smart trainer workouts in the browser [dundring/trainer](https://github.com/dundring/trainer) ☆`90`
+1. Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`86`
 1. NordicTrack treadmill and bike companion for QZ [cagnulein/QZCompanionNordictrackTreadmill](https://github.com/cagnulein/QZCompanionNordictrackTreadmill) ☆`85`
-1. Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`85`
 1. Zwift sensor integration for Home Assistant [snicker/zwift_hass](https://github.com/snicker/zwift_hass) ☆`79`
-1. Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`78`
+1. Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`79`
 1. Bridges ANT+ CSC and HR sensors to Bluetooth LE [starryalley/CSC_BLE_Bridge](https://github.com/starryalley/CSC_BLE_Bridge) ☆`78`
 1. Adaptive cycling planner with injury-prevention guardrails [platypus45/domestique](https://github.com/platypus45/domestique) ☆`77`
 1. Community bike trainer app for custom workouts [Feeflak/4Form](https://github.com/Feeflak/4Form) ☆`71`
-1. Rides a new real-world road each day on an FTMS bike [AyushPandey218/Wanderlap](https://github.com/AyushPandey218/Wanderlap) ☆`68`
+1. Rides a new real-world road each day on an FTMS bike [AyushPandey218/Wanderlap](https://github.com/AyushPandey218/Wanderlap) ☆`70`
 1. Browser smart trainer app over Web Bluetooth [bfree-trainer/bfree](https://github.com/bfree-trainer/bfree) ☆`64`
 1. Maps a Zwift Click V2 to a Bluetooth keyboard in any app [thomaschampagne/zwiftboard](https://github.com/thomaschampagne/zwiftboard) ☆`64`
 
 
 ---
 
-## 🌱 23 rising
+## 🌱 24 rising
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Turns Minecraft into an indoor cycling workout on a smart trainer [michidk/VoxVelo](https://github.com/michidk/VoxVelo) ☆`8`
 1. Desktop ERG workouts on a smart trainer over Bluetooth [TheElysium/opencycling](https://github.com/TheElysium/opencycling) ☆`10`
 1. Indoor cycling studio with smart trainer control and analytics [frr0/Veloberg](https://github.com/frr0/Veloberg) ☆`3`
-1. Turns Minecraft into an indoor cycling workout on a smart trainer [michidk/VoxVelo](https://github.com/michidk/VoxVelo) ☆`8`
 1. Launches a watt-controlled session on an indoor trainer [canssens/bullwatt](https://github.com/canssens/bullwatt) ☆`10`
 1. Rides real OSM roads in 3D on a smart trainer from Chrome [chrisperkles/serpentine](https://github.com/chrisperkles/serpentine) ☆`8`
 1. FitShow and FTMS protocol notes for a UNIX Fit bike [abordage/unixfit-sb990-ble](https://github.com/abordage/unixfit-sb990-ble) ☆`0`
+1. Collaborative indoor cycling with workouts and FTMS control [natrontech/wattroom](https://github.com/natrontech/wattroom) ☆`15`
 1. Indoor cycling on a smart trainer or OpenStreetMap in 3D [thpg/rezvivo](https://github.com/thpg/rezvivo) ☆`14`
 1. Creates and runs smart trainer workouts in the browser [jsmolka/workin](https://github.com/jsmolka/workin) ☆`12`
 1. Adds Zwift virtual shifting to Wahoo KICKR V5 [f0ns/VirtuShift](https://github.com/f0ns/VirtuShift) ☆`3`
