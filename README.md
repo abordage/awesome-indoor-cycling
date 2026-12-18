@@ -79,6 +79,7 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 - Uses Zwift Click with MyWhoosh for shifting and ERG [benoitzelsmann/swift-click](https://github.com/benoitzelsmann/swift-click) ☆`33`
 - Syncs video playback to BLE cycling speed and cadence [richbl/go-ble-sync-cycle](https://github.com/richbl/go-ble-sync-cycle) ☆`32`
 - Uses a gamepad to shift and steer in Zwift [VoltageSolutions/GameControllerForZwift](https://github.com/VoltageSolutions/GameControllerForZwift) ☆`17`
+- [Gymfuse](https://gymfuse.app) - Desktop app (macOS + Windows) that bridges Bluetooth FTMS gym equipment (treadmills, bikes, rowers) to Strava, Garmin Connect, Zwift, and Apple Health.
 
 
 ---
