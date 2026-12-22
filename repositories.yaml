@@ -50,6 +50,8 @@ categories:
         description: "Browser 3D indoor cycling game over Web Bluetooth FTMS"
       - url: https://github.com/JorgeMaTeixeira/zwift-docker-ble
         description: "Adds BlueZ BLE to netbrain/zwift without a phone bridge"
+      - url: https://github.com/zidekick/zidekick
+        description: "Puts a Zwift map and ride data on a phone or tablet at the bars"
 
   - name: Structured Training
     description: "ERG workouts, plans, and structured indoor sessions"
