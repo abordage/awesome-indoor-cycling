@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-indoor-cycling?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-44-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-43-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-indoor-cycling?color=blue)](https://github.com/abordage/awesome-indoor-cycling/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-9,772-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-9,749-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-indoor-cycling)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -63,7 +63,6 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 - Transforms a spin bike into a smart trainer [doudar/SmartSpin2k](https://github.com/doudar/SmartSpin2k) ☆`293`
 - Bridges pre-smart Tacx trainers to apps over ANT or BLE [WouterJD/FortiusANT](https://github.com/WouterJD/FortiusANT) ☆`169`
 - Bridges Bosch eBike Live Data to FTMS over nRF5 [bestie-org/BEStie](https://github.com/bestie-org/BEStie) ☆`17`
-- Shows Wahoo KICKR BIKE SHIFT on a LilyGO T-Display [stareat/wahoo-kickr-bike-shift-display](https://github.com/stareat/wahoo-kickr-bike-shift-display) ☆`23`
 - BLE to Direct Connect bridge that adds virtual shifting for Zwift [JuergenLeber/SHIFTR](https://github.com/JuergenLeber/SHIFTR) ☆`21`
 ## Tools & Integrations
 
@@ -105,8 +104,8 @@ Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling pla
 1. Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`90`
 1. NordicTrack treadmill and bike companion for QZ [cagnulein/QZCompanionNordictrackTreadmill](https://github.com/cagnulein/QZCompanionNordictrackTreadmill) ☆`85`
 1. Rides a new real-world road each day on an FTMS bike [AyushPandey218/Wanderlap](https://github.com/AyushPandey218/Wanderlap) ☆`82`
-1. Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`79`
 1. Zwift sensor integration for Home Assistant [snicker/zwift_hass](https://github.com/snicker/zwift_hass) ☆`79`
+1. Home Assistant component for Bluetooth FTMS fitness equipment [dudanov/hassio-ftms](https://github.com/dudanov/hassio-ftms) ☆`79`
 1. Bridges ANT+ CSC and HR sensors to Bluetooth LE [starryalley/CSC_BLE_Bridge](https://github.com/starryalley/CSC_BLE_Bridge) ☆`78`
 1. Adaptive cycling planner with injury-prevention guardrails [platypus45/domestique](https://github.com/platypus45/domestique) ☆`77`
 1. Community bike trainer app for custom workouts [Feeflak/4Form](https://github.com/Feeflak/4Form) ☆`71`
