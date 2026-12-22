@@ -30,59 +30,52 @@ categories:
 
 ```yaml
 categories:
-  - name: Virtual Cycling
+  - name: Category Name
     repos:
-      - url: https://github.com/zoffline/zwift-offline
-        description: "Runs Zwift without the online service"
-```
-
-### Category with Description
-
-```yaml
-categories:
-  - name: Trainer Protocols
-    description: "FTMS, FitShow, and other trainer Bluetooth stacks"
-    repos:
-      - url: https://github.com/owner/ftms-client
+      - url: https://github.com/owner/repository-name
+        description: "Runs Zwift offline through a local game server"
 ```
 
 ### Subcategories
 
 ```yaml
 categories:
-  - name: Tools
+  - name: Main Category
     subcategories:
-      - name: BLE
+      - name: Subcategory Name
         repos:
-          - url: https://github.com/owner/trainer-ble
-      - name: Analytics
-        repos:
-          - url: https://github.com/owner/ride-analytics
+          - url: https://github.com/owner/first-repository
+          - url: https://github.com/owner/second-repository
+          - url: https://github.com/owner/third-repository
 ```
 
 ## Complete Example
 
-Here's a complete example showing different structures:
+Here is a complete example showing different structures:
 
 ```yaml
 categories:
   - name: Virtual Cycling
     repos:
-      - url: https://github.com/zoffline/zwift-offline
-        description: "Runs Zwift without the online service"
+      - url: https://github.com/owner/virtual-ride
+        description: "Runs Zwift offline through a local game server"
 
   - name: Structured Training
     repos:
-      - url: https://github.com/dvmarinoff/Auuki
+      - url: https://github.com/owner/workout-app
 
   - name: Tools
     subcategories:
-      - name: BLE & Protocols
+      - name: Protocols
         repos:
-          - url: https://github.com/owner/ftms-bridge
-      - name: Hardware
+          - url: https://github.com/owner/ftms-client
+          - url: https://github.com/owner/fitshow-bridge
+          - url: https://github.com/owner/ble-scanner
+      - name: Analytics
         repos:
-          - url: https://github.com/owner/trainer-firmware
+          - url: https://github.com/owner/ride-chart
+          - url: https://github.com/owner/power-export
+          - url: https://github.com/owner/workout-stats
 ```
 
 ## Guidelines
@@ -90,14 +83,14 @@ categories:
 ### Repository Requirements
 
 - **GitHub only**: Only GitHub repositories are accepted
-- **Active projects**: The project is maintained. Do not add a repository that is archived, retired, unmaintained, suspended, moved, deprecated, obsolete, discontinued, or abandoned. When it lives at a new GitHub address, add that address
+- **Active projects**: The project should still be maintained
 - **Quality**: High-quality, useful projects
 - **Relevant**: Must fit the theme of the awesome list
+- **Open source**: The project is open source, and the code is in a public GitHub repository
 
 ### Quality Standards
 
 - Repository should have a clear README
-- Should be open source
 - Must have meaningful commit history
 - Should provide value to the community
 
@@ -107,16 +100,48 @@ categories:
 - Create new categories only when necessary
 - Keep category names clear and descriptive
 - Use subcategories for better organization when needed
+- A category with subcategories does not also list repositories at its root
+- Do not add a subcategory for fewer than three repositories
 
 ### Descriptions (Optional)
 
-- Keep descriptions brief and informative
-- Focus on what the repository does, not marketing language
-- Do not include URLs or Markdown links
-- Use sentence case
-- One phrase about what the project does, with no period at the end
-- Do not start the phrase with a project status (Archived, Retired, Unmaintained, Suspended, Moved, Deprecated). A finished project is removed, not described
-- Max length is calculated in characters per repository: 95 - 5 - link text - formatted star count. The 5 is the list marker, the space before the name, and the star. Link text is `owner/repo`, or `name` when set. Stars are the current count with a thousands separator (`1,000`). CI prints this maximum for every changed description and comments on the pull request when a changed description is rejected.
+The README line is a short phrase, then the repository link and stars. Write the phrase so a reader knows what to open the project for.
+
+**Do**
+
+- One English phrase about what the project does
+- Start with an action or the thing it acts on: `Runs Zwift offline through a local game server`
+- Sentence case; no period at the end
+- Prefer the concrete object over a vague noun (`calendar events`, not `data`)
+
+**Do not**
+
+- Marketing or filler: `awesome`, `best`, `powerful`, `simple`, `easy`, `modern`, `the official`, `open-source`, `free`
+- Wrappers: `A tool that…`, `This is…`, `Library for…`
+- Repeat the repository name (`owner/repo` is already the link)
+- URLs or Markdown links
+- Trail the list topic when every neighbor shares it (in this list, skip a trailing `for indoor cycling` or `Zwift` unless that is what sets the project apart)
+
+**Length**
+
+Visible README line max is 95 characters. Phrase limit:
+
+`90 − length(link text) − length(star count)`
+
+Link text is `owner/repo`, or `name` when set. Star count uses a thousands separator (`1,000`). CI prints the limit for every changed description and comments on the PR when a changed phrase is too long.
+
+**Examples**
+
+```yaml
+# Good
+description: "Runs Zwift offline through a local game server"
+description: "Runs structured smart trainer workouts in the browser"
+
+# Weak — rewrite before opening a PR
+description: "A powerful indoor cycling app for Zwift."
+description: "The best open-source trainer app"
+description: "owner/trainer-app indoor cycling tracker"
+```
 
 ## Commit messages
 
@@ -155,3 +180,4 @@ The daily README regeneration is committed as `chore: update README`.
 ---
 
 **Note**: The README.md file is automatically generated. Any manual edits to README.md will be overwritten during the next update.
+
