@@ -196,3 +196,5 @@ categories:
         description: "Virtual shifting on Kickr V5 with Zwift Click controllers"
       - url: https://github.com/f0ns/VirtuShift
         description: "Adds Zwift virtual shifting to Wahoo KICKR V5"
+      - url: https://github.com/JayQueue/MyWhoosh2Garmin
+        description: "Fixes MyWhoosh FIT files and uploads them to Connect"
