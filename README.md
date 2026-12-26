@@ -11,6 +11,8 @@
 
 Indoor cycling apps, smart trainers, FTMS and FitShow tools, virtual cycling platforms, and related utilities. This awesome list is automatically maintained with daily GitHub API updates. Projects are re-ranked daily based on current activity metrics.
 
+The list selects live projects by topic and activity. Repository code, dependencies, and behavior are not checked for security or vulnerabilities. Evaluate a project yourself before installing or connecting it.
+
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
 <details>
