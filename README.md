@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-indoor-cycling?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-47-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-indoor-cycling?color=blue)](https://github.com/abordage/awesome-indoor-cycling/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-9,997-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-10,005-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-indoor-cycling)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -29,9 +29,9 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 ## Virtual Cycling
 
-- Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,473`
+- Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,475`
 - Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`733`
-- Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`690`
+- Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`692`
 - Adds stats and widgets to the Zwift cycling client [SauceLLC/sauce4zwift](https://github.com/SauceLLC/sauce4zwift) ☆`180`
 - Rides Google Street View with a Bluetooth bike power meter [chadj/gpedal](https://github.com/chadj/gpedal) ☆`149`
 - Runs MyWhoosh on Linux with Bluetooth trainers [Dj0ulo/mywhoosh-linux](https://github.com/Dj0ulo/mywhoosh-linux) ☆`98`
@@ -51,7 +51,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Adaptive cycling planner with injury-prevention guardrails [platypus45/domestique](https://github.com/platypus45/domestique) ☆`80`
 - Browser smart trainer app over Web Bluetooth [bfree-trainer/bfree](https://github.com/bfree-trainer/bfree) ☆`64`
 - Community bike trainer app for custom workouts [Feeflak/4Form](https://github.com/Feeflak/4Form) ☆`71`
-- Cross-platform indoor cycling with FTMS ERG workouts [MaximumTrainer/MaximumTrainer_Redux](https://github.com/MaximumTrainer/MaximumTrainer_Redux) ☆`29`
+- Cross-platform indoor cycling with FTMS ERG workouts [MaximumTrainer/MaximumTrainer_Redux](https://github.com/MaximumTrainer/MaximumTrainer_Redux) ☆`30`
 - Local ERG rides, training analytics, plans, and AI coaching [dacronje-quant/Apex-Velo-Lab](https://github.com/dacronje-quant/Apex-Velo-Lab) ☆`23`
 - Creates .mrc, .erg, .zwo and .fit workouts from a text file [helderlopes/MRC_creator](https://github.com/helderlopes/MRC_creator) ☆`17`
 ## Trainer Protocols
@@ -71,8 +71,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - BLE to Direct Connect bridge that adds virtual shifting for Zwift [JuergenLeber/SHIFTR](https://github.com/JuergenLeber/SHIFTR) ☆`21`
 ## Tools & Integrations
 
-- Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,283`
-- Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`959`
+- Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,285`
+- Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`960`
 - Simulates an indoor bike trainer or runner over BLE [paixaop/zwack](https://github.com/paixaop/zwack) ☆`131`
 - Fixes MyWhoosh FIT files and uploads them to Connect [JayQueue/MyWhoosh2Garmin](https://github.com/JayQueue/MyWhoosh2Garmin) ☆`131`
 - Syncs TrainingPeaks, TrainerRoad, and Intervals.icu [freekode/tp2intervals](https://github.com/freekode/tp2intervals) ☆`101`
@@ -92,12 +92,12 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,283`
-1. Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,473`
-1. Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`959`
+1. Performance software for cyclists, runners, and coaches [GoldenCheetah/GoldenCheetah](https://github.com/GoldenCheetah/GoldenCheetah) ☆`2,285`
+1. Runs Zwift offline through a local game server [zoffline/zwift-offline](https://github.com/zoffline/zwift-offline) ☆`1,475`
+1. Zwift bridge for smart treadmills and bikes [cagnulein/qdomyos-zwift](https://github.com/cagnulein/qdomyos-zwift) ☆`960`
 1. Runs structured smart trainer workouts in the browser [dvmarinoff/Auuki](https://github.com/dvmarinoff/Auuki) ☆`946`
 1. Runs Zwift on Linux in Docker with the companion app [netbrain/zwift](https://github.com/netbrain/zwift) ☆`733`
-1. Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`690`
+1. Virtual gear shifting for rider apps via Zwift controllers [OpenBikeControl/bikecontrol](https://github.com/OpenBikeControl/bikecontrol) ☆`692`
 1. Transforms a spin bike into a smart trainer [doudar/SmartSpin2k](https://github.com/doudar/SmartSpin2k) ☆`294`
 1. Adds stats and widgets to the Zwift cycling client [SauceLLC/sauce4zwift](https://github.com/SauceLLC/sauce4zwift) ☆`180`
 1. Controls BLE bike trainers, power meters, and HR monitors [zacharyedwardbull/pycycling](https://github.com/zacharyedwardbull/pycycling) ☆`177`
@@ -125,10 +125,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Indoor cycling studio with smart trainer control and analytics [frr0/Veloberg](https://github.com/frr0/Veloberg) ☆`3`
 1. Rides real OSM roads in 3D on a smart trainer from Chrome [chrisperkles/serpentine](https://github.com/chrisperkles/serpentine) ☆`11`
 1. Shows Wahoo Kickr workouts and GPX climbs on Android [aothmane-control/OpenTrainer](https://github.com/aothmane-control/OpenTrainer) ☆`10`
 1. Browser ERG workouts over Web Bluetooth with 3D worlds [Arthurpfz/croissant-ride](https://github.com/Arthurpfz/croissant-ride) ☆`14`
-1. Indoor cycling studio with smart trainer control and analytics [frr0/Veloberg](https://github.com/frr0/Veloberg) ☆`3`
 1. Browser 3D indoor cycling game over Web Bluetooth FTMS [stammkneipe-dev/voltonaut](https://github.com/stammkneipe-dev/voltonaut) ☆`3`
 1. Adds Zwift virtual shifting to Wahoo KICKR V5 [f0ns/VirtuShift](https://github.com/f0ns/VirtuShift) ☆`4`
 1. Installs and runs Zwift on Linux with Wine and BLE sensors [bpauli/zwift-bootstrap](https://github.com/bpauli/zwift-bootstrap) ☆`10`
